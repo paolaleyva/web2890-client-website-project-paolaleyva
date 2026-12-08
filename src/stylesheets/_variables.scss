@@ -1,0 +1,35 @@
+// ===== Ogden Nature Center brand tokens (Bootstrap overrides) =====
+$forest:  #2f5d3a;   // primary: white text on it
+$bark:    #2b241d;   // dark / footer
+$sunset:  #e8833a;   // secondary (raptor-feather orange): dark text on it
+$sage:    #eaf0e4;   // light surfaces
+$marsh:   #2b6383;   // info / eyebrow text
+
+$primary: $forest;
+$secondary: $sunset;
+$info: $marsh;
+$dark: $bark;
+$light: $sage;
+
+$body-color: #222821;
+$link-color: $forest;
+$link-hover-color: #1f3f27;
+
+$font-family-sans-serif: "Work Sans Variable", system-ui, -apple-system, "Segoe UI", sans-serif;
+$headings-font-family: "Fraunces Variable", Georgia, serif;
+$headings-font-weight: 800;
+$display-font-weight: 800;
+$font-size-base: 1.0625rem;
+$line-height-base: 1.65;
+
+$border-radius: .5rem;
+$border-radius-lg: 1rem;
+$btn-border-radius: .4rem .4rem 1.1rem .4rem;   // leaf-shaped buttons
+$btn-border-radius-lg: .5rem .5rem 1.4rem .5rem;
+$btn-padding-y: .65rem;
+$btn-padding-x: 1.35rem;
+$btn-font-weight: 700;
+$input-border-color: #6d7a6a;                   // ≥ 3:1 against white (WCAG 1.4.11)
+$focus-ring-color: rgba($sunset, .7);
+$enable-shadows: true;
+$lead-font-weight: 400;

@@ -1,3 +1,134 @@
-/* Your styles go here */
+/* Ogden Nature Center: Bootstrap 5.3 customized with Sass */
+@import "variables";
 @import "bootstrap/scss/bootstrap.scss";
 @import "bootstrap-icons/font/bootstrap-icons.css";
+
+// ===================== Global =====================
+:focus-visible { outline: 3px solid $sunset; outline-offset: 3px; box-shadow: none; }
+.skip-link { position: absolute; z-index: 2000; top: .5rem; left: .5rem; padding: .75rem 1rem; background: $bark; color: #fff; border-radius: .5rem; }
+img { height: auto; }
+.eyebrow { font-weight: 700; text-transform: uppercase; letter-spacing: .14em; font-size: .82rem; color: $marsh; margin-bottom: .5rem; }
+.section { padding-block: clamp(3rem, 6vw, 5.5rem); }
+.section-head { margin-bottom: 2rem; }
+.band-sage { background: $sage; }
+.btn-secondary { color: $bark; &:hover, &:focus { color: $bark; background: #f09a57; } }
+h1, h2, h3 { text-wrap: balance; }
+
+// ===================== Top bar + header =====================
+.hours-bar { background: $bark; color: #f3eee6; font-size: .9rem; padding-block: .4rem; a { color: #fff; } }
+.open-dot { display: inline-block; width: .55rem; height: .55rem; border-radius: 50%; background: #7cc68a; margin-right: .35rem; }
+.site-header { background: #fff; position: sticky; top: 0; z-index: 1030; box-shadow: 0 1px 0 rgba(0,0,0,.08); }
+.navbar-brand { display: flex; align-items: center; gap: .65rem; color: $forest; }
+.brand-text { font-family: $headings-font-family; font-weight: 800; line-height: 1; font-size: 1.35rem;
+  span { font-size: .95rem; font-weight: 600; letter-spacing: .02em; } }
+// CSS-drawn logo mark: a leaf (opposite rounded corners) with a sunset "sun"
+.brand-mark { position: relative; width: 2.4rem; height: 2.4rem; border-radius: 0 70% 0 70%; background: $forest;
+  &::after { content: ""; position: absolute; width: .8rem; height: .8rem; border-radius: 50%; background: $sunset; top: .35rem; right: .35rem; } }
+.nav-link { font-weight: 600; color: $bark; }
+.nav-link.active { color: $forest; text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: .4em; text-decoration-color: $sunset; }
+
+// ===================== Hero =====================
+.hero { position: relative; display: grid; min-height: clamp(30rem, 78vh, 44rem); background: $forest; overflow: hidden; }
+.hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.hero-overlay { position: relative; display: flex; align-items: center; padding-block: 5rem 7rem; color: #fff;
+  background: linear-gradient(100deg, rgba(43,36,29,.88) 0%, rgba(43,36,29,.6) 45%, rgba(43,36,29,.15) 100%); }
+.hero h1 { color: #fff; max-width: 14ch; }
+.hero .lead { max-width: 48ch; }
+.hero .eyebrow { color: #ffc898; }
+.hero .hills { position: absolute; bottom: -1px; left: 0; right: 0; }
+
+// CSS/SVG rolling-hills divider with a gentle drift animation
+.hills { line-height: 0; overflow: hidden;
+  svg { width: 104%; margin-left: -2%; height: clamp(2.5rem, 6vw, 5rem); display: block; }
+  .h1 { fill: $sage; animation: drift 18s ease-in-out infinite alternate; }
+  .h2 { fill: #fff; } }
+@keyframes drift { from { transform: translateX(-1.5%); } to { transform: translateX(1.5%); } }
+
+// ===================== Quick info =====================
+.quick-info { margin-top: -2.5rem; position: relative; z-index: 2; }
+.info-tile { background: #fff; border-radius: $border-radius-lg; padding: 1.4rem 1.5rem; height: 100%; box-shadow: 0 .75rem 2rem rgba(43,36,29,.12); border-top: .35rem solid $sunset;
+  p { margin: 0; } .info-icon { font-size: 1.6rem; } h2 { margin: .35rem 0; } }
+
+// ===================== Cards =====================
+.feature-card { border: 0; overflow: hidden; box-shadow: 0 .5rem 1.5rem rgba(43,36,29,.1);
+  .card-img-top { aspect-ratio: 3 / 2; object-fit: cover; transition: transform .4s ease; }
+  &:hover .card-img-top { transform: scale(1.04); }
+  .card-link { font-weight: 700; } }
+// Arched photo frame (CSS shape)
+.photo-arch { border-radius: 50% 50% 1rem 1rem / 32% 32% 1rem 1rem; /* literal values: Sass would treat "$var / 32%" as division */ aspect-ratio: 4 / 3.4; object-fit: cover; width: 100%; }
+
+// ===================== Events =====================
+.event-card { background: #fff; border-radius: $border-radius-lg; overflow: hidden; box-shadow: 0 .5rem 1.5rem rgba(43,36,29,.1); height: 100%; border-left: .4rem solid $forest; }
+.event-card--big { border-left: 0; .event-img { width: 100%; aspect-ratio: 16 / 8; object-fit: cover; } }
+.event-body { padding: 1.4rem 1.6rem; }
+.event-date { font-weight: 700; color: $marsh; text-transform: uppercase; letter-spacing: .1em; font-size: .8rem; margin-bottom: .3rem; }
+.event-list { display: grid; gap: 1rem; }
+.event-row { display: grid; grid-template-columns: 6rem 1fr; gap: 1.25rem; align-items: center; padding: 1.1rem; background: $sage; border-radius: $border-radius-lg; }
+.event-row-date { background: $forest; color: #fff; text-align: center; border-radius: $border-radius; padding: .6rem; font-family: $headings-font-family; font-weight: 800; line-height: 1.1;
+  span { display: block; font-family: $font-family-sans-serif; font-size: .75rem; text-transform: uppercase; letter-spacing: .1em; font-weight: 600; } }
+.member-band { background: $forest; color: #fff; h2 { color: #fff; } }
+
+// ===================== Inner page hero =====================
+.page-hero { position: relative; background: linear-gradient(120deg, $bark 0%, $forest 70%); color: #fff; padding-top: 4.5rem;
+  h1 { color: #fff; max-width: 20ch; } .eyebrow { color: #ffc898; } .lead { max-width: 52ch; margin-bottom: 3rem; } }
+
+// ===================== Visit =====================
+.hours-table { caption-side: top; font-weight: 600; th { font-weight: 600; } }
+.steps-list { counter-reset: s; list-style: none; padding: 0;
+  li { counter-increment: s; position: relative; padding-left: 2.6rem; margin-bottom: .8rem; }
+  li::before { content: counter(s); position: absolute; left: 0; top: -.1rem; width: 1.9rem; height: 1.9rem; border-radius: 50%; background: $sunset; color: $bark; font-weight: 800; display: grid; place-items: center; } }
+.access-card { background: #fff; border: 3px solid $marsh; border-radius: $border-radius-lg; padding: clamp(1.5rem, 4vw, 2.5rem); }
+.rule { display: flex; align-items: center; gap: .8rem; padding: 1rem 1.2rem; background: $sage; border-radius: $border-radius-lg; height: 100%;
+  span { font-size: 1.6rem; } p { margin: 0; font-weight: 600; } }
+
+// ===================== Programs =====================
+.program-card { padding: 1.5rem; border-radius: $border-radius-lg; background: #fff; box-shadow: 0 .5rem 1.5rem rgba(43,36,29,.1); border-top: .35rem solid $forest; }
+.program-age { display: inline-block; background: $sage; color: $forest; font-weight: 700; font-size: .8rem; padding: .2rem .7rem; border-radius: 999px; }
+.accordion-button:not(.collapsed) { color: $bark; background: #fff; }
+
+// ===================== Get involved =====================
+.tier { position: relative; padding: 2rem 1.75rem; border-radius: $border-radius-lg; background: #fff; box-shadow: 0 .5rem 1.5rem rgba(43,36,29,.1); display: flex; flex-direction: column;
+  ul { padding-left: 1.1rem; flex: 1; } }
+.tier--featured { background: $forest; color: #fff; transform: translateY(-.5rem); h3 { color: #fff; } }
+.tier-flag { position: absolute; top: -.85rem; left: 1.75rem; background: $sunset; color: $bark; font-weight: 800; font-size: .8rem; padding: .25rem .8rem; border-radius: 999px; }
+.tier-price { font-family: $headings-font-family; font-weight: 800; font-size: 1.8rem; }
+.form-card { background: #fff; border-radius: $border-radius-lg; box-shadow: 0 .75rem 2rem rgba(43,36,29,.12); padding: clamp(1.5rem, 4vw, 2.75rem); }
+.donate-card { display: flex; flex-wrap: wrap; gap: 1.5rem; justify-content: space-between; align-items: center; background: $sage; border-radius: $border-radius-lg; padding: clamp(1.5rem, 4vw, 3rem); border-left: .5rem solid $sunset; }
+
+// ===================== About timeline =====================
+.timeline { list-style: none; padding: 0; position: relative; margin: 0;
+  &::before { content: ""; position: absolute; left: 2.2rem; top: .5rem; bottom: .5rem; width: 3px; background: $sage; }
+  li { position: relative; display: flex; gap: 1.2rem; align-items: center; margin-bottom: 1.5rem; p { margin: 0; font-weight: 600; } } }
+.tl-year { position: relative; z-index: 1; flex: 0 0 4.4rem; text-align: center; background: $forest; color: #fff; font-family: $headings-font-family; font-weight: 800; padding: .5rem 0; border-radius: $border-radius; }
+
+// ===================== Footer =====================
+.site-footer { background: $bark; color: #ece6dc; margin-top: 3rem;
+  .hills { background: #fff; .h1 { fill: #4a3f33; } .h2 { fill: $bark; } }
+  a { color: #fff; } h2 { color: #ffc898; text-transform: uppercase; letter-spacing: .12em; }
+  .footer-brand { font-family: $headings-font-family; font-weight: 800; font-size: 1.5rem; color: #fff; }
+  .footer-credit { color: #c9bfb1; } }
+
+// ===================== Breakpoints (media queries) =====================
+@include media-breakpoint-down(md) {
+  .quick-info { margin-top: 1.5rem; }
+  .display-3 { font-size: 2.4rem; }
+  .event-row { grid-template-columns: 4.5rem 1fr; }
+  .tier--featured { transform: none; }
+}
+@include media-breakpoint-between(md, lg) { .display-3 { font-size: 3rem; } }
+@include media-breakpoint-up(xl) { .hero-overlay { padding-block: 6rem 8rem; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .hills .h1 { animation: none; }
+  .feature-card .card-img-top { transition: none; }
+  .feature-card:hover .card-img-top { transform: none; }
+}
+
+// ===================== Added from the final proposal =====================
+// Animal ambassador profile cards (About) — link to the full profiles on the Nature Center's site
+.animal-profiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+.animal-profile { background: #fff; border-radius: $border-radius-lg; padding: 1rem 1.1rem; box-shadow: 0 .5rem 1.5rem rgba($bark, .08);
+  p { color: $marsh; font-weight: 600; font-size: .95rem; } a { font-weight: 700; } }
+// Injured wildlife callout (Visit)
+.injured-card { background: $sage; border-left: .5rem solid $marsh; border-radius: $border-radius-lg; padding: clamp(1.5rem, 4vw, 2.5rem);
+  ul { margin-bottom: 1rem; } }

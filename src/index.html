@@ -1,28 +1,196 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="utf-8">
-  <title>WEB 2890 - Project 2</title>
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="index,follow">
-  <meta name="description" content="TODO: Project 2 ...">
-
+  <title>Home | Ogden Nature Center</title>
+  <meta name="description" content="A 152-acre nature preserve and education center in Ogden, Utah: trails, animal ambassadors, programs and events.">
   <link rel="stylesheet" href="./stylesheets/main.scss">
-</head>
-
-<body>
-  <!-- Your HTML goes here -->
-  <h1 class="display-2 text-center my-5 py-5">
-    <span class="d-block py-5 mt-5">
-      <i class="bi bi-filetype-html text-primary"></i> / 
-      <i class="bi bi-filetype-css text-danger"></i> / 
-      <i class="bi bi-filetype-js text-success"></i>
-    </span>
-    
-    Project 2: A multiple-page project of your choosing.
-  </h1>
-
   <script type="module" src="./javascripts/main.js"></script>
+</head>
+<body>
+  <a class="visually-hidden-focusable skip-link" href="#main">Skip to main content</a>
+  <aside class="hours-bar" aria-label="Hours and phone">
+    <div class="container d-flex flex-wrap justify-content-between gap-2">
+      <p class="mb-0"><span class="open-dot" aria-hidden="true"></span> Open Mon–Fri 9–5 · Sat 9–4 · Closed Sundays</p>
+      <p class="mb-0"><a href="tel:+18016217595">801&#8209;621&#8209;7595</a></p>
+    </div>
+  </aside>
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg" aria-label="Main">
+      <div class="container">
+        <a class="navbar-brand" href="/index.html">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-text">Ogden<br><span>Nature Center</span></span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+            <li class="nav-item"><a class="nav-link active" href="/index.html" aria-current="page">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="/visit.html">Visit</a></li>
+            <li class="nav-item"><a class="nav-link" href="/programs.html">Programs &amp; Events</a></li>
+            <li class="nav-item"><a class="nav-link" href="/get-involved.html">Get Involved</a></li>
+            <li class="nav-item"><a class="nav-link" href="/about.html">About &amp; Contact</a></li>
+            <li class="nav-item ms-lg-3"><a class="btn btn-secondary" href="/get-involved.html#membership">Become a member</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <img src="/images/hero_wetland_trail.jpg" alt="TODO: describe the hero photo (e.g., a boardwalk trail through cattails at golden hour)" class="hero-img" width="1920" height="1080">
+      <div class="hero-overlay">
+        <div class="container">
+          <p class="eyebrow">152 acres in the heart of Ogden</p>
+          <h1 id="hero-title" class="display-3">Wild places, right in town.</h1>
+          <p class="lead">Walk wetland trails, meet Utah's birds of prey, and slow down for an afternoon. Utah's first nature center has been uniting people with nature for 50 years.</p>
+          <div class="d-flex flex-wrap gap-3">
+            <a class="btn btn-secondary btn-lg" href="/visit.html">Plan your visit</a>
+            <a class="btn btn-outline-light btn-lg" href="/programs.html">Explore programs</a>
+          </div>
+        </div>
+      </div>
+      <div class="hills" aria-hidden="true"><svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path class="h1" d="M0,60 C200,10 420,90 640,40 C860,0 1100,80 1440,30 L1440,90 L0,90 Z"/><path class="h2" d="M0,75 C260,40 520,95 780,60 C1040,30 1240,85 1440,55 L1440,90 L0,90 Z"/></svg></div>
+    </section>
+
+    <section class="container quick-info" aria-label="Visitor information at a glance">
+      <div class="row g-3">
+        <div class="col-md-4"><div class="info-tile"><span class="info-icon" aria-hidden="true">🕘</span><h2 class="h5">Hours</h2><p>Mon–Fri 9 am–5 pm<br>Sat 9 am–4 pm · Sun closed</p></div></div>
+        <div class="col-md-4"><div class="info-tile"><span class="info-icon" aria-hidden="true">🎟</span><h2 class="h5">Admission</h2><p>Adults $8 · Seniors &amp; kids $5<br>Under 2 and members free</p></div></div>
+        <div class="col-md-4"><div class="info-tile"><span class="info-icon" aria-hidden="true">📍</span><h2 class="h5">Find us</h2><p>966 W. 12th Street, Ogden<br>I‑15 exit 344, then 1.5 mi east</p></div></div>
+      </div>
+    </section>
+
+    <section class="section container" aria-labelledby="explore-title">
+      <div class="section-head text-center">
+        <p class="eyebrow">Things to do</p>
+        <h2 id="explore-title">Find your way into nature</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <article class="card feature-card h-100">
+            <img src="/images/animal_ambassador_owl.jpg" alt="TODO: describe the animal ambassador photo" class="card-img-top" width="1200" height="900" loading="lazy">
+            <div class="card-body">
+              <h3 class="h4">Meet the animal ambassadors</h3>
+              <p>More than 20 non-releasable animals, from eagles and owls to snakes and salamanders, help visitors learn up close.</p>
+              <a class="stretched-link card-link" href="/about.html#animals">Meet them<span class="visually-hidden">: Meet the animal ambassadors</span></a>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <article class="card feature-card h-100">
+            <img src="/images/walking_trail.jpg" alt="TODO: describe the trail photo" class="card-img-top" width="1200" height="800" loading="lazy">
+            <div class="card-body">
+              <h3 class="h4">Walk the trails</h3>
+              <p>Wander easy trails through ponds, woods and wetlands. Over 149 bird species have been spotted here.</p>
+              <a class="stretched-link card-link" href="/visit.html#trails">Trail info<span class="visually-hidden">: Walk the trails</span></a>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <article class="card feature-card h-100">
+            <img src="/images/field_trip_kids.jpg" alt="TODO: describe the field trip photo" class="card-img-top" width="1200" height="800" loading="lazy">
+            <div class="card-body">
+              <h3 class="h4">Learn outdoors</h3>
+              <p>Field trips for K–8, preschool programs, homeschool naturalists, camps and classes for all ages.</p>
+              <a class="stretched-link card-link" href="/programs.html">See programs<span class="visually-hidden">: Learn outdoors</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band-sage" aria-labelledby="birding-title">
+      <div class="container"><div class="row g-4 g-lg-5 align-items-center">
+        <div class="col-lg-6"><img src="/images/birding_walk.jpg" alt="TODO: describe the birding photo" class="img-fluid photo-arch" width="1200" height="800" loading="lazy"></div>
+        <div class="col-lg-6">
+          <p class="eyebrow">Community program</p>
+          <h2 id="birding-title">New to birding? Start with Birding 101.</h2>
+          <p>Join a guided community bird walk and learn to spot and name the birds that live on the preserve. The Nature Center is a birding hot spot in urban Utah, with ponds and varied habitats that draw over 149 species.</p>
+          <a class="btn btn-primary" href="/programs.html#community">See community programs</a>
+        </div>
+      </div></div>
+    </section>
+
+    <section class="section container" aria-labelledby="events-title">
+      <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 section-head">
+        <div><p class="eyebrow">Gather with us</p><h2 id="events-title" class="mb-0">Signature events</h2></div>
+        <a class="btn btn-outline-primary" href="/programs.html#events">Full calendar</a>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-7">
+          <article class="event-card event-card--big">
+            <img src="/images/wildwoods_bash.jpg" alt="TODO: describe the event photo" class="event-img" width="1200" height="800" loading="lazy">
+            <div class="event-body">
+              <p class="event-date">Annual · Late summer</p>
+              <h3>Wildwoods BASH</h3>
+              <p>The Nature Center's signature fundraiser: an evening in the preserve's backyard that keeps programs and animal care going.</p>
+            </div>
+          </article>
+        </div>
+        <div class="col-lg-5 d-grid gap-4">
+          <article class="event-card"><div class="event-body"><p class="event-date">Summer</p><h3 class="h4">Songbird Summer Nights</h3><p>A summer concert series: evening music on the preserve, surrounded by nature and neighbors.</p></div></article>
+          <article class="event-card"><div class="event-body"><p class="event-date">Year-round</p><h3 class="h4">Facility rentals</h3><p>Host gatherings in one of Utah's greenest buildings, surrounded by nature.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section member-band" aria-labelledby="member-cta">
+      <div class="container"><div class="row g-4 align-items-center">
+        <div class="col-lg-8">
+          <h2 id="member-cta">Make it official, nature lover.</h2>
+          <p class="lead mb-0">Memberships start at $50 a year, with free admission and reciprocal entry to 140+ nature centers nationwide.</p>
+        </div>
+        <div class="col-lg-4 text-lg-end"><a class="btn btn-secondary btn-lg" href="/get-involved.html#membership">Join today</a></div>
+      </div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="hills" aria-hidden="true"><svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path class="h1" d="M0,60 C200,10 420,90 640,40 C860,0 1100,80 1440,30 L1440,90 L0,90 Z"/><path class="h2" d="M0,75 C260,40 520,95 780,60 C1040,30 1240,85 1440,55 L1440,90 L0,90 Z"/></svg></div>
+    <div class="container py-5">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <p class="footer-brand">Ogden Nature Center</p>
+          <p>Uniting people with nature since 1975: Utah's first nature center.</p>
+          <address class="mb-0">966 W. 12th Street, Ogden, Utah 84404<br><a href="tel:+18016217595">801&#8209;621&#8209;7595</a></address>
+        </div>
+        <nav class="col-6 col-lg-2" aria-label="Footer">
+          <h2 class="h6">Explore</h2>
+          <ul class="list-unstyled">
+            <li><a href="/visit.html">Plan a visit</a></li>
+            <li><a href="/programs.html">Programs</a></li>
+            <li><a href="/programs.html#events">Events</a></li>
+            <li><a href="/about.html">About</a></li>
+          </ul>
+        </nav>
+        <div class="col-6 col-lg-2">
+          <h2 class="h6">Support</h2>
+          <ul class="list-unstyled">
+            <li><a href="/get-involved.html#membership">Membership</a></li>
+            <li><a href="/get-involved.html#volunteer">Volunteer</a></li>
+            <li><a href="/get-involved.html#donate">Donate</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <h2 class="h6">Field notes newsletter</h2>
+          <form class="needs-validation" novalidate>
+            <label for="news-email" class="form-label">Get events and bird sightings by email</label>
+            <div class="input-group has-validation">
+              <input type="email" class="form-control" id="news-email" name="email" autocomplete="email" required aria-describedby="news-email-error">
+              <button class="btn btn-secondary" type="submit">Sign up</button>
+              <div id="news-email-error" class="invalid-feedback">Enter an email like name@example.com.</div>
+            </div>
+            <p class="form-status small mt-2 mb-0" role="status"></p>
+          </form>
+        </div>
+      </div>
+      <p class="small mt-4 mb-0 footer-credit">Concept redesign by Paola Leyva for WEB 2890 at Weber State University. Not the official Ogden Nature Center website.</p>
+    </div>
+  </footer>
 </body>
 </html>
